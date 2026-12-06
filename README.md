@@ -594,6 +594,7 @@ The authoritative task order and handoff are in [TASKS.md](docs/plan/TASKS.md) a
 - [Pilot results and release status](docs/pilot-results.md)
 - [Detailed case coverage](docs/plan/CASE-COVERAGE.md)
 - [Implementation status](docs/plan/STATUS.md)
+- [Daily player health monitor for MG accounts (plan)](docs/plan/DAILY-PLAYER-HEALTH-MONITOR.md)
 
 ## Known limitations
 
